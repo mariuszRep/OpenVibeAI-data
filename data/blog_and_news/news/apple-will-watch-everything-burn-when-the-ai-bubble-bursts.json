@@ -1,0 +1,46 @@
+{
+  "id": "apple-will-watch-everything-burn-when-the-ai-bubble-bursts",
+  "slug": "apple-will-watch-everything-burn-when-the-ai-bubble-bursts",
+  "title": "Apple Will 'Watch Everything Burn' When the AI Bubble Bursts",
+  "summary": "Ed Zitron argues the AI industry's trillion-dollar data center buildout is built on broken economics, with OpenAI losing $20.9 billion in 2025 and token-based billing creating unsustainable cost structures. Apple, having spent a fraction of what hyperscalers have on AI infrastructure, may be well-positioned to watch the collapse from the sidelines while making selective acquisitions.",
+  "sourceUrl": "https://www.macrumors.com/2026/07/27/ed-zitron-apple-watch-it-burn-ai-bubble-bursts",
+  "sourceName": "MacRumors",
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2026/07/27/ed-zitron-apple-watch-it-burn-ai-bubble-bursts",
+      "name": "MacRumors",
+      "role": "official"
+    }
+  ],
+  "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/apple-will-watch-everything-burn-when-the-ai-bubble-bursts",
+  "publishedAt": "2026-07-28",
+  "selectedAt": "2026-07-30",
+  "category": "Technology Analysis",
+  "tags": [
+    "AI Bubble",
+    "Apple",
+    "Ed Zitron",
+    "OpenAI",
+    "Data Centers",
+    "Memory Prices",
+    "Apple Intelligence",
+    "Vision Pro"
+  ],
+  "impactAnalysis": {
+    "summary": "The AI bubble's collapse could trigger systemic financial contagion through private credit and pension funds exposed to data center debt, while Apple's conservative AI spending positions it to weather the downturn. Consumers will continue paying inflated hardware prices driven by AI-driven memory demand.",
+    "scope": "industry-wide",
+    "affectedAreas": [
+      "AI Industry",
+      "Financial Markets",
+      "Consumer Hardware Pricing",
+      "Enterprise Software"
+    ]
+  },
+  "confidence": 0.82,
+  "featured": false,
+  "order": 2,
+  "shareText": "Ed Zitron argues the AI industry's trillion-dollar data center buildout is built on broken economics, with OpenAI losing $20.9 billion in 2025 and token-based billing creating unsustainable cost structures. Apple, having spent a fraction of what hyperscalers have on AI...",
+  "xPost": "Ed Zitron: AI's economics are fundamentally broken — OpenAI lost $20.9B in 2025, token billing is passing costs to consumers, and Apple will \"watch everything burn\" from the sidelines as the trillion-dollar data center bubble deflates. The full interview: openvibe.ai/blog-and-news/news",
+  "linkedinPost": "Ed Zitron has spent years arguing the AI buildout will never pay for itself. In a new interview with MacRumors, he lays out the case in meticulous detail: OpenAI lost $20.9 billion on $13 billion in revenue last year. Token-based billing means companies like Uber burned annual AI budgets in a single quarter. And the trillion dollars hyperscalers have poured into data centers since 2022 requires $1.5 trillion in new profit to justify — profit that simply does not exist.\n\nApple, by contrast, has spent roughly $14 billion on AI — a rounding error compared to the industry. Its AI push fizzled with users. Its hardware prices are rising because AI data center demand has doubled memory costs. And if the bubble bursts, Zitron argues, Apple will sit on the sidelines and watch everything burn, making selective acquisitions as competitors collapse.\n\nThe full conversation covers everything from Oracle's existential bet on OpenAI to whether the Vision Pro represents a better long-term bet than large language models. It is essential reading for anyone trying to understand where the AI industry is actually headed.",
+  "type": "news"
+}
