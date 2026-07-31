@@ -1,0 +1,47 @@
+{
+  "id": "chrome-fixed-more-security-bugs-in-two-milestones-than-in-the-previous-23-combined-google-says-ai-is-why",
+  "slug": "chrome-fixed-more-security-bugs-in-two-milestones-than-in-the-previous-23-combined-google-says-ai-is-why",
+  "title": "Chrome fixed more security bugs in two milestones than in the previous 23 combined — Google says AI is why",
+  "summary": "Google's Chrome Security Team says it fixed 1,072 security bugs in Chrome 149 and 150 — more than across the previous 23 milestones combined — driven by AI agents that find, triage, and patch vulnerabilities. The team detailed a pipeline of Gemini-based discovery, multi-agent fixing loops, CI-integrated bug blocking, accelerated release cadences, and memory-safety hardening in a July 30 blog post.",
+  "sourceUrl": "https://blog.google/security/chrome-stronger-with-every-update",
+  "sourceName": "Hacker News AI",
+  "sources": [
+    {
+      "url": "https://blog.google/security/chrome-stronger-with-every-update",
+      "name": "Hacker News AI",
+      "role": "official"
+    }
+  ],
+  "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/chrome-fixed-more-security-bugs-in-two-milestones-than-in-the-previous-23-combined-google-says-ai-is-why",
+  "publishedAt": "2026-07-31",
+  "selectedAt": "2026-07-31",
+  "category": "AI & Cybersecurity",
+  "tags": [
+    "Chrome",
+    "Google",
+    "AI security",
+    "vulnerability management",
+    "Gemini",
+    "memory safety",
+    "patch gap",
+    "open source"
+  ],
+  "impactAnalysis": {
+    "summary": "Google's disclosure that AI agents now find, triage, and patch the majority of Chrome vulnerabilities signals a structural shift in how enterprise-grade software security is delivered, with security-fix rates roughly an order of magnitude above historical milestones. The 13-year-old sandbox escape and 20+ production vulnerabilities blocked in May demonstrate immediate defensive value, while accelerated release cadences and automated patching set a new bar competitors and regulators may be measured against.",
+    "scope": "industry-wide",
+    "affectedAreas": [
+      "web browser security",
+      "vulnerability management",
+      "AI engineering",
+      "developer tooling",
+      "open source security"
+    ]
+  },
+  "confidence": 0.92,
+  "featured": false,
+  "order": 2,
+  "shareText": "Google's Chrome Security Team says it fixed 1,072 security bugs in Chrome 149 and 150 — more than across the previous 23 milestones combined — driven by AI agents that find, triage, and patch vulnerabilities. The team detailed a pipeline of Gemini-based discovery, multi-agent...",
+  "xPost": "Google fixed 1,072 Chrome security bugs in just two milestones — more than the previous 23 combined. AI agents now find, triage & patch vulnerabilities, blocked 20+ bugs from production in May alone, and caught a 13-year-old sandbox escape. The AI era is reshaping how software gets secured. #Chrome #AI #Cybersecurity",
+  "linkedinPost": "Google's Chrome Security Team just published a striking number: in the last two milestones, Chrome 149 and 150, they fixed 1,072 security bugs — more than the total across the previous 23 milestones combined.\n\nThe driver is an AI-powered vulnerability pipeline that now spans the entire \"life of a bug\": Gemini-based harnesses find vulnerabilities across the codebase (including a 13-year-old sandbox escape), automated triage filters, reproduces, and routes reports in four phases, and multi-agent loops of fixing/critic/test-writing agents generate and validate patches before human review. BigSleep and CodeMender run in CI every 24 hours and blocked 20+ vulnerabilities from production in May alone.\n\nEqually notable is the operational side: piloting two security releases per week, dynamic patching to remove restart friction, and a two-track memory-safety strategy that hardens C++ (MiraclePtr, spanification) while shifting to Rust.\n\nThe takeaway: an increase in bugs found and fixed is not a sign of failure — each one is a foothold denied to attackers. AI-era defenders are scaling faster than AI-era attackers, and the web is getting safer with every update.",
+  "type": "news"
+}

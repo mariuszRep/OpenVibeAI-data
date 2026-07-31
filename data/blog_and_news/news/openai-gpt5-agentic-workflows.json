@@ -17,7 +17,7 @@
   "shareText": "OpenAI previewed GPT-5's native agentic capabilities at Developer Day — autonomous multi-step task execution with built-in error recovery. The agent era is here. 🤖 #AI #OpenAI #GPT5",
   "confidence": 0.95,
   "featured": false,
-  "order": 21,
+  "order": 29,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/openai-gpt5-agentic-workflows"
 }

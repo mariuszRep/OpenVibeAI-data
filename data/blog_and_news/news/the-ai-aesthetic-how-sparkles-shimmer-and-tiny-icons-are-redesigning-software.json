@@ -1,0 +1,47 @@
+{
+  "id": "the-ai-aesthetic-how-sparkles-shimmer-and-tiny-icons-are-redesigning-software",
+  "slug": "the-ai-aesthetic-how-sparkles-shimmer-and-tiny-icons-are-redesigning-software",
+  "title": "The AI Aesthetic: How Sparkles, Shimmer, and Tiny Icons Are Redesigning Software",
+  "summary": "Design writer Jim Nielsen catalogs the emerging \"AI aesthetic\" — sparkle emojis, shimmering text, tiny icons, beige palettes, and whack-a-mole controls — and asks which of these idioms will outlive the AI fad. Drawing on the hamburger menu as a precedent, he notes that idioms born from one era's constraints often become permanent parts of software interaction paradigms. The post is a field guide to a design language that is still being written, with real stakes for every product team building in the AI era.",
+  "sourceUrl": "https://blog.jim-nielsen.com/2026/ai-aesthetic",
+  "sourceName": "Jim Nielsen's Blog",
+  "sources": [
+    {
+      "url": "https://blog.jim-nielsen.com/2026/ai-aesthetic",
+      "name": "Jim Nielsen's Blog",
+      "role": "official"
+    }
+  ],
+  "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/the-ai-aesthetic-how-sparkles-shimmer-and-tiny-icons-are-redesigning-software",
+  "publishedAt": "2026-07-31",
+  "selectedAt": "2026-07-31",
+  "category": "Design & Culture",
+  "tags": [
+    "AI aesthetic",
+    "design idioms",
+    "UI design",
+    "UX",
+    "AI interfaces",
+    "streaming text",
+    "desktop apps",
+    "product design"
+  ],
+  "impactAnalysis": {
+    "summary": "The AI aesthetic is spreading beyond AI apps into mainstream software, giving designers a shared visual vocabulary for signaling \"AI-powered\" — and a warning about non-deterministic UI patterns. Product teams are already making implicit choices about adopting these idioms, with lasting effects on interface conventions. The risk is that transient fad patterns (whack-a-mole controls) bake in alongside genuinely useful ones (streaming and shimmering status cues).",
+    "scope": "industry-wide",
+    "affectedAreas": [
+      "product design",
+      "UI/UX",
+      "desktop apps",
+      "AI interfaces",
+      "design systems"
+    ]
+  },
+  "confidence": 0.72,
+  "featured": false,
+  "order": 7,
+  "shareText": "Design writer Jim Nielsen catalogs the emerging \"AI aesthetic\" — sparkle emojis, shimmering text, tiny icons, beige palettes, and whack-a-mole controls — and asks which of these idioms will outlive the AI fad. Drawing on the hamburger menu as a precedent, he notes that idioms...",
+  "xPost": "Sparkles now mean AI. Shimmering text means \"thinking.\" Tiny icons, beige palettes, and whack-a-mole toggles are the new software vernacular. Jim Nielsen catalogs the AI aesthetic — and asks which idioms will outlive the fad. https://blog.jim-nielsen.com/2026/ai-aesthetic",
+  "linkedinPost": "Every tech era leaves design idioms behind. Mobile gave us the hamburger menu. AI is giving us sparkles, shimmering text, and impossibly tiny icons.\n\nJim Nielsen's new essay catalogs the emerging \"AI aesthetic\": the sparkle emoji that now means intelligence, the shimmer that has been repurposed from \"thinking\" to any asynchronous task, the beige-and-orange palette taking over the internet, and the whack-a-mole toggles that repaint the UI under your cursor.\n\nHis sharpest observation: the non-determinism of AI's grain has seeped into its UI. The same unpredictability that makes models feel magical is showing up in our buttons — and that's a failure mode, not a feature.\n\nThe question worth sitting with: which of today's AI idioms will take seed and become permanent parts of software interaction, the way the hamburger menu did? The answer is being written in every chat window right now.",
+  "type": "news"
+}
