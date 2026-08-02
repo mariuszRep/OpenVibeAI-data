@@ -23,7 +23,7 @@
   "linkedinPost": "Japan and NVIDIA have launched what NVIDIA describes as the world's first national AI infrastructure for physical AI. The 140MW Vera Rubin AI factory (13,750 Vera CPUs, 27,500 Rubin GPUs) will power METI's FRONTia Project, building open multimodal foundation models for robotics, digital twins, and AI agents. A major step for sovereign AI in manufacturing and robotics.",
   "confidence": 0.95,
   "featured": false,
-  "order": 26,
+  "order": 28,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/japan-nvidia-worlds-first-national-ai-infrastructure"
 }

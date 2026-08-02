@@ -22,7 +22,7 @@
   "linkedinPost": "Moonshot AI has released Kimi K3, a 2.8-trillion-parameter open-weight LLM with native vision and a 1-million-token context window — the largest open model announced to date. Full weights are expected by July 27. Source: Xinhua https://english.news.cn/20260717/66d0dd4a939b430ab2334c766a92ea93/c.html",
   "confidence": 0.95,
   "featured": false,
-  "order": 20,
+  "order": 22,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/moonshot-kimi-k3-open-weight-model"
 }

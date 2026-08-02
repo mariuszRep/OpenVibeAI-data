@@ -19,7 +19,7 @@
   "linkedinPost": "Anthropic has released Claude Opus 4.8, featuring significant improvements in multimodal reasoning and long-context understanding. A major step forward for AI-assisted scientific research.",
   "confidence": 0.98,
   "featured": false,
-  "order": 27,
+  "order": 29,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/claude-4-opus-multimodal-reasoning"
 }

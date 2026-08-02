@@ -38,7 +38,7 @@
   },
   "confidence": 0.92,
   "featured": false,
-  "order": 12,
+  "order": 14,
   "shareText": "A developer used Lean 4 to formally verify an AI-generated 3D mesh intersection algorithm, showing that a human-only needs to review 93 lines of formal specification to certify correctness of 1,000+ lines of AI-written code. The project uncovered three bugs in a non-verified C++...",
   "xPost": "93 lines of spec. 60,000 lines of AI proofs. Zero trust in the LLM. \n\nA new project uses Lean 4 to formally verify AI-written 3D mesh intersection code — and found 3 bugs in the non-verified C++ version the same AI wrote.\n\nYou don't need to trust AI code when you can prove it correct. 🧵⬇️",
   "linkedinPost": "A fascinating new open-source project demonstrates a radically different approach to trusting AI-generated code: don't trust it at all — prove it correct instead.\n\nThe developer @schildep built a formally verified 3D mesh intersection algorithm in Lean 4, where the AI wrote both the 1,000+ line implementation and 60,000+ lines of formal proofs. A human only needs to review 93 lines of formal specification. The Lean proof checker guarantees the implementation matches the spec, with zero trust placed in the LLM.\n\nWhen the same AI was asked to write a C++ version without formal verification, an independent comparison found 3 distinct bugs — all rare edge cases that conventional testing would almost certainly miss.\n\nThis approach — using AI for implementation and proofs while humans own the concise formal specification — could point toward a future where we don't have to choose between AI productivity and software correctness. It's expensive in tokens and compute, but for safety-critical geometry kernels, the math checks out.",

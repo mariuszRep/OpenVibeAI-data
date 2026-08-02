@@ -37,8 +37,8 @@
     ]
   },
   "confidence": 0.75,
-  "featured": true,
-  "order": 1,
+  "featured": false,
+  "order": 3,
   "shareText": "Yann LeCun, the former Meta chief AI scientist, is building a new type of artificial intelligence at his Paris startup AMI Labs because he believes large language models can never understand the physical world. Backed by a $1bn-plus seed round including Nvidia and Jeff Bezos's...",
   "xPost": "Yann LeCun left Meta to build AI that understands the physical world — because LLMs \"are not particularly smart\" and are \"largely hopeless for robotics.\" His Paris startup AMI Labs raised $1bn+ from Nvidia and Bezos's fund. The future of AI, he says, is world models, not bigger chatbots. https://www.bbc.com/news/articles/cj6gr0xkyr3o",
   "linkedinPost": "Yann LeCun spent a decade as Meta's chief AI scientist, then left in 2025 to do something most of the industry isn't: build an AI that isn't based on ChatGPT-style technology at all.\n\nHis Paris startup AMI Labs raised more than $1bn in one of Europe's biggest seed rounds, with investors including Nvidia and the fund managing Jeff Bezos's private wealth. The bet: large language models can code and write, but they \"don't have an underlying understanding\" — and they are \"largely hopeless for robotics.\"\n\nLeCun and Oxford professor Ingmar Posner are among a growing group betting on world models: AI that builds abstractions of physical reality and reasons about the outcomes of actions. The pen test says it all — an LLM will guess which direction a falling pen goes; a world model knows there's no point guessing.\n\nThe question is no longer how much further chatbots can scale. It's whether scaling was ever the answer. Industrial deployments could come as soon as next year.",

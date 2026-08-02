@@ -22,7 +22,7 @@
   "linkedinPost": "xAI's Grok 4.3 is now generally available on Amazon Bedrock, giving teams a reasoning-first model with 1M-token context and configurable effort for agentic workflows via the Mantle engine. Source: AWS https://aws.amazon.com/blogs/machine-learning/introducing-grok-on-amazon-bedrock/",
   "confidence": 0.9,
   "featured": false,
-  "order": 25,
+  "order": 27,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/grok-4-3-amazon-bedrock"
 }

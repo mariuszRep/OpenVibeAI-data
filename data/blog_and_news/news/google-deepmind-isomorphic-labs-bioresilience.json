@@ -23,7 +23,7 @@
   "linkedinPost": "Google DeepMind and Isomorphic Labs today shared their joint approach to bioresilience, outlining how frontier AI models support prevention, detection, and response to biological threats. The work builds on AlphaFold, IsoDDE, and AlphaGenome and includes 15+ government and biosecurity partnerships. Read the official post: https://deepmind.google/blog/our-approach-to-bioresilience/",
   "confidence": 0.95,
   "featured": false,
-  "order": 24,
+  "order": 26,
   "type": "news",
   "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/google-deepmind-isomorphic-labs-bioresilience"
 }
