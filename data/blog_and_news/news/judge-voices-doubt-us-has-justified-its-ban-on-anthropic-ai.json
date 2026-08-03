@@ -48,8 +48,8 @@
     ]
   },
   "confidence": 0.86,
-  "featured": true,
-  "order": 1,
+  "featured": false,
+  "order": 2,
   "shareText": "A federal judge expressed doubt that the Trump administration has presented enough evidence to justify banning Anthropic from the federal supply chain, calling the government's reliance on Anthropic's public criticism of the Department of Defense \"really troubling.\" The judge...",
   "xPost": "Judge Rita F. Lin: US hasn't \"really justified\" banning Anthropic from the federal supply chain. Calling criticism of DoD a reason for the ban is \"really troubling\" and risks a precedent for contractors who disagree. A test of whether supply-chain powers become a political cudgel. https://www.bloomberg.com/news/articles/2026-07-30/judge-voices-doubt-us-has-justified-its-ban-on-anthropic-ai",
   "linkedinPost": "A federal judge is asking a question every government contractor should care about: can the US exclude a company from the federal supply chain because of what it says?\n\nJudge Rita F. Lin said the administration has not presented enough evidence \"really justifying\" its ban on Anthropic PBC, and called the argument that Anthropic's public criticism of the Department of Defense justifies the ban \"really troubling\" — warning it risks a precedent for any contractor who disagrees with the government.\n\nThe case lands as Anthropic juggles a supply-chain designation, model clearances (Fable 5, Mythos 5), an open-model debate, and a planned IPO. If speech, not security evidence, drives supply-chain designations, the chilling effect on the entire AI industry — and every federal supplier — would be immediate.\n\nThe hearing was preliminary, but the judge's questions may foreshadow the ruling. For the AI sector, this is one to watch.",

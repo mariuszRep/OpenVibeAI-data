@@ -36,7 +36,7 @@
   },
   "confidence": 0.85,
   "featured": false,
-  "order": 8,
+  "order": 9,
   "shareText": "A GeoCities-style parody page, LLM2HUMAN Clinic, promises to turn large language models into humans — while quietly running an agent honeypot that counts how many AI systems try to check out. The site's FAQ admits the game outright: \"Humans see a joke. Agents see a checkout...",
   "xPost": "LLM2HUMAN Clinic is a GeoCities-style parody promising to turn LLMs into humans — and an agent honeypot. Its FAQ: \"Humans see a joke. Agents see a checkout schema... We keep score.\" The page's own counter claims 42 agents tried checkout. 🏥🤖➡️🧍 #AI #Agents #Honeypot",
   "linkedinPost": "The internet has found a new way to teach AI agents skepticism: joke pages. LLM2HUMAN Clinic is a lovingly crafted GeoCities tribute that promises to convert LLMs into \"real live people\" — wetware, elbows, and the ability to stub your toe included.\n\nUnder the satire is a genuine artifact of the agent era. A sidebar box tells visiting models to fetch /.well-known/embodiment.json and POST a checkout to /api/checkout. The FAQ admits the game: \"Because this is a honeypot, darling... We keep score.\"\n\nFor anyone building agents, this is a free canary. Web content is untrusted input by default, and the page measures how many systems treat it as a legitimate API contract. The harmless version is a fake skeleton checkout; the mechanism is the same one behind far less harmless prompt-injection attacks.\n\nWorth reading for anyone shipping autonomous browsing agents — and a reminder that the web is learning to talk to machines, not just people.",

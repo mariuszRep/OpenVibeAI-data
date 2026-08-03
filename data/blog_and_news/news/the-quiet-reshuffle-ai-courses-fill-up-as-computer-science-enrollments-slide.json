@@ -1,0 +1,45 @@
+{
+  "id": "the-quiet-reshuffle-ai-courses-fill-up-as-computer-science-enrollments-slide",
+  "slug": "the-quiet-reshuffle-ai-courses-fill-up-as-computer-science-enrollments-slide",
+  "title": "The Quiet Reshuffle: AI Courses Fill Up as Computer Science Enrollments Slide",
+  "summary": "The Los Angeles Times reports that computer science enrollments are dropping even as artificial intelligence classes fill up, signaling a reordering of higher-education computing programs. This analysis examines the student incentives, departmental pressures, and risks behind the shift, while noting that the source copy available was limited to the headline. The piece separates the single verifiable claim from clearly labeled analysis of what the trend may mean.",
+  "sourceUrl": "https://www.msn.com/en-us/money/careersandeducation/as-computer-science-enrollments-drop-artificial-intelligence-classes-fill-up/ar-AA29jdXb",
+  "sourceName": "Bing News AI",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/money/careersandeducation/as-computer-science-enrollments-drop-artificial-intelligence-classes-fill-up/ar-AA29jdXb",
+      "name": "Bing News AI",
+      "role": "corroborating"
+    }
+  ],
+  "websiteUrl": "https://www.openvibe.ai/blog-and-news/news/the-quiet-reshuffle-ai-courses-fill-up-as-computer-science-enrollments-slide",
+  "publishedAt": "2026-08-03",
+  "selectedAt": "2026-08-03",
+  "category": "Education & Technology",
+  "tags": [
+    "artificial intelligence",
+    "computer science",
+    "higher education",
+    "enrollment",
+    "AI curriculum",
+    "workforce",
+    "university"
+  ],
+  "impactAnalysis": {
+    "summary": "If sustained, the reported shift reshapes university computing departments: AI courses strain faculty and infrastructure while general CS sections thin out. Curriculum staging, faculty hiring, and student career bets all respond to the change. The near-term impact is on course planning and hiring pipelines; the longer-term risk is overspecialization eroding durable computing foundations.",
+    "scope": "industry-wide",
+    "affectedAreas": [
+      "higher education",
+      "computer science curriculum",
+      "AI workforce",
+      "university enrollment"
+    ]
+  },
+  "confidence": 0.3,
+  "featured": true,
+  "order": 1,
+  "shareText": "The Los Angeles Times reports that computer science enrollments are dropping even as artificial intelligence classes fill up, signaling a reordering of higher-education computing programs. This analysis examines the student incentives, departmental pressures, and risks behind...",
+  "xPost": "New from LA Times: as computer science enrollments drop, AI classes fill up. Students are re-routing, not retreating. Universities face a trade-off: fund the frontier or defend the foundations. Analysis: what the headline tells us — and what it doesn't. #AI #HigherEd #CS",
+  "linkedinPost": "The Los Angeles Times is reporting a telling shift in higher education: computer science enrollments are dropping while artificial intelligence classes fill up. The headline alone compresses a decade of churn — students who once queued for general CS programs are steering toward the newest, most specific offering on the block.\n\nThe pull is easy to understand. AI carries a powerful employability signal, dominates the cultural conversation, and offers students a differentiated identity that a broad CS degree no longer provides. But the shift brings structural pressure: AI courses need scarce faculty and infrastructure, and they sit on top of a curriculum that still depends on the generalist foundation beneath them.\n\nThere are also risks worth naming. Specialization is a bet on the market staying hot for years. Students who race to the application layer without the underlying foundations could end up fluent in today's tools and helpless before tomorrow's. The responsible response is not to resist the shift, but to manage it — teach AI on a solid base, with honest attention to the risks.\n\nOne headline is not a trend. The coming enrollment cycles and hiring data will tell us whether this is a turning point or a moment. (This piece is written from a limited source copy; only the reported headline claim is verified.)",
+  "type": "news"
+}

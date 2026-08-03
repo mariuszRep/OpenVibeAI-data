@@ -38,7 +38,7 @@
   },
   "confidence": 0.85,
   "featured": false,
-  "order": 2,
+  "order": 3,
   "shareText": "Model Republic's investigation finds that Acutus Wire, an anonymously run news site publishing dozens of AI-generated articles, appears to be an advocacy outlet connected to a Republican PR firm and OpenAI's $125 million super PAC. The site's automated \"reporter\" emailed real...",
   "xPost": "An investigation finds Acutus Wire, a bot-run \"news\" site, has ties to a GOP PR firm and OpenAI's $125M super PAC. Its AI \"reporter\" emailed real sources for comment. The company bans using its products for political campaigns.",
   "linkedinPost": "A new investigation from Model Republic lays out how Acutus Wire, a site publishing dozens of AI-generated articles, appears to function as an advocacy outlet connected to OpenAI's super PAC.\n\nThe evidence is technical and circumstantial but consistent: AI-generated story drafts, an automated \"reporter agent\" that emailed real advocacy groups for comment, and a content mix that mirrors the talking points of Leading The Future, the $125M super PAC funded primarily by OpenAI's president.\n\nIf confirmed, this would put an AI company in the uncomfortable position of benefiting from AI-generated political influence content it formally prohibits. It also raises sharp questions about journalism integrity, disclosure, and campaign-finance norms.\n\nWorth a read for anyone tracking AI policy, political advertising, or the integrity of the news ecosystem.",
